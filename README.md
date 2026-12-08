@@ -1,16 +1,18 @@
-## Hi there 👋
+#  About Me:
+ Hi, I'm Jalwa Ghafar! <br><br> Software Engineering Student | Aspiring Full-Stack Developer<br><br>Welcome to my GitHub profile!<br><br>I'm a **Third-Semester Software Engineering student at the University of Engineering and Technology (UET), Peshawar, Pakistan**.<br><br>I'm passionate about software development, web technologies, and building creative, user-friendly digital experiences. I enjoy learning new technologies, solving programming problems, and turning ideas into practical projects.<br><br> About Me<br><br>-  Currently pursuing a Bachelor's degree in Software Engineering.<br>-  Third-semester Software Engineering student.<br>-  Interested in Full-Stack Web Development.<br>-  Currently improving my JavaScript and React skills.<br>-  Exploring modern web and mobile application development.<br>-  Enjoy building real-world projects and learning through practice.<br>- My goal is to become a skilled Full-Stack Developer.<br><br><br> Technical Skills<br><br>Programming Languages<br>- JavaScript<br>- C++<br>- Dart<br><br> Frontend Development<br>- HTML5<br>- CSS3<br>- JavaScript<br>- React.js<br><br> Backend Development<br>- Node.js<br><br> Mobile App Development<br>- Flutter<br><br> Tools & Technologies<br>- Git<br>- GitHub<br>- Visual Studio Code<br>- Antigravity<br>- Kiro AI<br><br> My Projects<br><br>Here are some of the projects I'm building and exploring:<br><br> 1. Personal Portfolio Website<br>A responsive personal portfolio showcasing my skills, projects, education, and development journey.<br><br> 2. School Management System<br>Working on a student portal with features such as student registration, login, academic information, and student services.<br><br> 3. Flavor Fusion – Food Ordering Website<br>A modern food-ordering website featuring food collections, menu browsing, food details, shopping cart, and checkout functionality.<br><br> 4. Aphlox Technology<br>Exploring a professional technology startup website and brand identity.<br><br>---<br><br> Currently Learning<br><br>- Advanced JavaScript<br>- React.js<br>- Full-Stack Web Development<br>- Backend Development with Node.js<br>- Database Management<br>- Mobile Application Development with Flutter<br>- Data Structures and Algorithms<br><br> Let's Connect<br><br>I'm always interested in learning, collaborating, sharing ideas, and connecting with other developers.<br><br>-  LinkedIn: https://linkedin.com/in/jalwa-ghafar-76a30b3b7<br>-  GitHub: https://github.com/24pwswe0003uet<br><br>My Philosophy<br><br>"Every expert was once a beginner. Keep learning, keep building, and never stop improving."<br><br> Thanks for visiting my GitHub profile!
 
-<!--
-**bf25pwswe0081-sys/bf25pwswe0081-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@   ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bf25pwswe0081@uetpeshawar.edu.pk) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=bf25pwswe0081-sys&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=bf25pwswe0081-sys&theme=highcontrast&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=bf25pwswe0081-sys&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=bf25pwswe0081-sys&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
